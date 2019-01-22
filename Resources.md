@@ -15,3 +15,6 @@
 3. [using puppeteer for webscraping](https://learnscraping.com/nodejs-web-scraping-with-puppeteer/)
 4. [Puppeteer official documentation](https://pptr.dev/#?product=Puppeteer&version=v1.10.0&show=api-class-dialog)
 5. [Apify tutorial](https://kb.apify.com/actor/how-to-log-in-to-a-website-using-puppeteer)
+
+#### Real-world webscraping problem statement:
+> [webscraping problem statement](https://blog.miguelgrinberg.com/post/easy-web-scraping-with-nodejs)
